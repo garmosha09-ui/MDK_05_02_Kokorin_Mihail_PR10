@@ -34,7 +34,7 @@ namespace Regex_Кокорин.Windows
                 DepartmentCode.Text = EditPassports.DepartmentCode;
                 SeriesAndNumber.Text = EditPassports.SeriesAndNumber;
                 DateOfBirth.Text = EditPassports.DateOfBirth;
-                PlaceOfBirth.Text = EditPassports.PlaceOfBirth;
+                PlaceOfBirth.Text = EditPassports.PlaceOfBirth; 
                 this.EditPassports = EditPassports;
                 BtnAdd.Content = "Изменить";
             }
