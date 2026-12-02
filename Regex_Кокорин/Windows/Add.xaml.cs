@@ -56,6 +56,11 @@ namespace Regex_Кокорин.Windows
                 MessageBox.Show("Не правильно указано отчество пользователя");
                 return;
             }
+            if (string.IsNullOrEmpty(Issued.Text) || !Classes.Common.CheckRegex.Match("^[а-яА-я]*$", Issued.Text))
+            {
+                MessageBox.Show("Не правильно указано паспорт выдан пользователя");
+                return;
+            }
             if (EditPassports == null)
             {
                 EditPassports = new Classes.Passport();
