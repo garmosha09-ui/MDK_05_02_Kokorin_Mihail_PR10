@@ -47,7 +47,7 @@ namespace Regex_Кокорин
         private void Delete(object sender, RoutedEventArgs e)
         {
             if (lv_passport.SelectedIndex > -1)
-            {
+            { 
                 Passports.Remove(lv_passport.SelectedItem as Classes.Passport);
                 LoadPassport();
             }
